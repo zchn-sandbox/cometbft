@@ -24,23 +24,16 @@ simple and well understood, maintainers will indicate their support with a
 heartfelt emoji.
 
 If the issue would benefit from thorough discussion, maintainers may request
-that you create a [Request For
-Comment](https://github.com/cometbft/cometbft/tree/main/docs/references/rfc) in the
-CometBFT repo. Discussion at the RFC stage will build collective
-understanding of the dimensions of the problems and help structure conversations
-around trade-offs.
+that you create a design discussion in a GitHub issue or discussion thread
+before proceeding to implementation.
 
-When the problem is well understood but the solution leads to large structural
-changes to the code base, these changes should be proposed in the form of an
-[Architectural Decision Record (ADR)](./docs/references/architecture/). The ADR will help
-build consensus on an overall strategy to ensure the code base maintains
-coherence in the larger context. If you are not comfortable with writing an ADR,
-you can open a less-formal issue and the maintainers will help you turn it into
-an ADR.
+**Design decisions** are documented in `DESIGN.md` files co-located with the
+relevant code. Create or update the appropriate `DESIGN.md` in the same PR as
+your code change.
 
-> How to pick a number for the ADR?
-
-Find the largest existing ADR number and bump it by 1.
+> **Note:** ADRs (Architecture Decision Records) and RFCs have been retired.
+> Historical ADRs and RFCs are preserved in [`docs/archive/`](./docs/archive/)
+> for reference only.
 
 When the problem as well as proposed solution are well understood,
 changes should start with a [draft
