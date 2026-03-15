@@ -1,0 +1,17 @@
+module: mempool
+repo: cometbft/cometbft
+go_package: github.com/cometbft/cometbft/mempool
+provides:
+  - Transaction mempool (CList-based and app-side variants)
+  - CheckTx validation
+  - Tx gossip via p2p
+key_types:
+  - Mempool
+  - CListMempool
+  - AppMempool
+  - TxInfo
+depends_on:
+  - p2p
+  - abci
+status: stable
+notes: "AppMempool delegates mempool logic to the application via ABCI"
