@@ -1,0 +1,17 @@
+module: consensus
+repo: cometbft/cometbft
+go_package: github.com/cometbft/cometbft/consensus
+provides:
+  - BFT consensus state machine
+  - Block proposal and voting
+  - Commit finalization
+key_types:
+  - State
+  - RoundState
+  - Reactor
+  - WAL
+depends_on:
+  - p2p
+  - mempool
+  - state
+status: stable
